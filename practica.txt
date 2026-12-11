@@ -1,0 +1,8 @@
+Mi primera práctica con Git y GitHub.
+
+Nombre: Karol Dayanna Arango Carvajal
+Curso: Ingeniería de Software 2025-II
+Asignatura: Aplicaciones Open Source
+Fecha: 01/12/2026
+
+Estoy aprendiendo a usar control de versiones.
